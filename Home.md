@@ -13,5 +13,5 @@ Android [Google Play](https://play.google.com/store/apps/details?id=org.aykit.My
 
 
 ## 3rd-party Developer Documentation
-Documentation for people who want to integrate their apps with ownCloud Notes
+Documentation for people who want to integrate their apps with Nextcloud Notes
 * [Notes app v0.2 API documentation](wiki/API-0.2)
