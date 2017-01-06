@@ -1,6 +1,6 @@
 ## 3rd-party Clients
 
-#### [ownCloud Notes](https://github.com/stefan-niedermann/OwnCloud-Notes)
+#### [Nextcloud Notes](https://github.com/stefan-niedermann/nextcloud-notes)
 Android [Google Play](https://play.google.com/store/apps/details?id=it.niedermann.owncloud.notes) & [F-Droid](https://f-droid.org/repository/browse/?fdid=it.niedermann.owncloud.notes)
 
 #### [CloudNotes](http://peterandlinda.com/cloudnotes)
