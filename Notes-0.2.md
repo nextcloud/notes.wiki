@@ -11,11 +11,13 @@
     {
         "id": 76,
         "modified": 1376753464,
-        "title": "New note"
+        "title": "New note",
         "content": "New note\n and something more",
+        "favorite": false
     }, // etc
 ]
 ```
+Note: the attribute `favorite` exists since 2.1.0.
 
 ## Get a note
 
@@ -31,10 +33,12 @@
 {
     "id": 76,
     "modified": 1376753464,
-    "title": "New note"
+    "title": "New note",
     "content": "New note\n and something more",
+    "favorite": false
 }
 ```
+Note: the attribute `favorite` exists since 2.1.0.
 
 
 ## Create a note
@@ -46,18 +50,24 @@ Creates a new note and returns the note. The title is generated from the first l
 * **Parameters**: 
 ```js
 {
-    "content": "New content"
+    "content": "New content",
+    "modified": 1376753464,
+    "favorite": false
 }
 ```
+Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time.
+
 * **Returns**:
 ```js
 {
     "id": 76,
-    "content": "",
     "modified": 1376753464,
-    "title": ""
+    "title": "New title",
+    "content": "New content",
+    "favorite": false
 }
 ```
+Note: the attribute `favorite` exists since 2.1.0.
 
 ## Update a note
 Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server. The title is generated from the first line of the content. If no content is passed, a translated string **New note** will be returned as title
@@ -69,19 +79,25 @@ Updates a note with the id noteId. Always update your app with the returned titl
 ```js
 {
     "content": "New content",
+    "modified": 1483888647,
+    "favorite": true
 }
 ```
+Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time. If `favorite` is omitted, the notes favorite attribute is not changed. Since 2.1.0, `content` is optional. If `content` is omitted, the notes content is not changed.
+
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
 * **Returns**: 
 ```js
 {
     "id": 76,
+    "modified": 1483888647,
+    "title": "New title",
     "content": "New content",
-    "modified": 1376753464,
-    "title": "New title"
+    "favorite": true
 }
 ```
+Note: the attribute `favorite` exists since 2.1.0.
 
 
 
