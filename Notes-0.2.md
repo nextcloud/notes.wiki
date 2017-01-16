@@ -12,12 +12,13 @@
         "id": 76,
         "modified": 1376753464,
         "title": "New note",
+        "category": "sub-directory",
         "content": "New note\n and something more",
         "favorite": false
     }, // etc
 ]
 ```
-Note: the attribute `favorite` exists since 2.1.0.
+Note: the attribute `favorite` exists since 2.1.0. The attribute `category` exists since 2.2.0 and contains the sub-directory in which the note is located (`string` or `null` if none).
 
 ## Get a note
 
@@ -34,11 +35,12 @@ Note: the attribute `favorite` exists since 2.1.0.
     "id": 76,
     "modified": 1376753464,
     "title": "New note",
+    "category": "sub-directory",
     "content": "New note\n and something more",
     "favorite": false
 }
 ```
-Note: the attribute `favorite` exists since 2.1.0.
+Note: the attribute `favorite` exists since 2.1.0. The attribute `category` exists since 2.2.0 and contains the sub-directory in which the note is located (`string` or `null` if none).
 
 
 ## Create a note
@@ -63,11 +65,12 @@ Note: the attributes `modified` and `favorite` are optional and exist since 2.1.
     "id": 76,
     "modified": 1376753464,
     "title": "New title",
+    "category": null,
     "content": "New content",
     "favorite": false
 }
 ```
-Note: the attribute `favorite` exists since 2.1.0.
+Note: the attribute `favorite` exists since 2.1.0. The attribute `category` exists since 2.2.0 and contains the sub-directory in which the note is located (`string` or `null` if none).
 
 ## Update a note
 Updates a note with the id noteId. Always update your app with the returned title because the title can be renamed if there are collisions on the server. The title is generated from the first line of the content. If no content is passed, a translated string **New note** will be returned as title
@@ -93,11 +96,12 @@ Note: the attributes `modified` and `favorite` are optional and exist since 2.1.
     "id": 76,
     "modified": 1483888647,
     "title": "New title",
+    "category": "sub-directory",
     "content": "New content",
     "favorite": true
 }
 ```
-Note: the attribute `favorite` exists since 2.1.0.
+Note: the attribute `favorite` exists since 2.1.0. The attribute `category` exists since 2.2.0 and contains the sub-directory in which the note is located (`string` or `null` if none).
 
 
 
