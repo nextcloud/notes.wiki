@@ -53,11 +53,12 @@ Creates a new note and returns the note. The title is generated from the first l
 ```js
 {
     "content": "New content",
+    "category": "sub-directory",
     "modified": 1376753464,
     "favorite": false
 }
 ```
-Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time.
+Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time. The attribute `category` is optional and exists since 2.3.0.
 
 * **Returns**:
 ```js
@@ -65,7 +66,7 @@ Note: the attributes `modified` and `favorite` are optional and exist since 2.1.
     "id": 76,
     "modified": 1376753464,
     "title": "New title",
-    "category": null,
+    "category": "sub-directory",
     "content": "New content",
     "favorite": false
 }
@@ -82,11 +83,12 @@ Updates a note with the id noteId. Always update your app with the returned titl
 ```js
 {
     "content": "New content",
+    "category": "new sub-directory",
     "modified": 1483888647,
     "favorite": true
 }
 ```
-Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time. If `favorite` is omitted, the notes favorite attribute is not changed. Since 2.1.0, `content` is optional. If `content` is omitted, the notes content is not changed.
+Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time. If `favorite` is omitted, the notes favorite attribute is not changed. Since 2.1.0, `content` is optional. If `content` is omitted, the notes content is not changed. The attribute `category` is optional and exists since 2.3.0.
 
 * **Return codes**:
  * **HTTP 404**: If the note does not exist
@@ -96,7 +98,7 @@ Note: the attributes `modified` and `favorite` are optional and exist since 2.1.
     "id": 76,
     "modified": 1483888647,
     "title": "New title",
-    "category": "sub-directory",
+    "category": "new sub-directory",
     "content": "New content",
     "favorite": true
 }
