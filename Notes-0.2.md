@@ -28,7 +28,7 @@ Note: the attribute `favorite` exists since 2.1.0. The attribute `category` exis
 * **Parameters**: 
   * **exclude** (since 0.6): fields which should be excluded, seperated with a comma e.g.: **?exclude=content,title**
 * **Return codes**:
- * **HTTP 404**: If the note does not exist
+  * **HTTP 404**: If the note does not exist
 * **Returns**:
 ```js
 {
@@ -49,6 +49,8 @@ Creates a new note and returns the note. The title is generated from the first l
 * **Status**: Implemented
 * **Method**: POST
 * **Route**: /notes
+* **Return codes**:
+  * **HTTP 507**: If the server storage is full
 * **Parameters**: 
 ```js
 {
@@ -91,7 +93,8 @@ Updates a note with the id noteId. Always update your app with the returned titl
 Note: the attributes `modified` and `favorite` are optional and exist since 2.1.0. If `modified` is omitted, the notes modified date is set to the current server time. If `favorite` is omitted, the notes favorite attribute is not changed. Since 2.1.0, `content` is optional. If `content` is omitted, the notes content is not changed. The attribute `category` is optional and exists since 2.3.0.
 
 * **Return codes**:
- * **HTTP 404**: If the note does not exist
+  * **HTTP 404**: If the note does not exist
+  * **HTTP 507**: If the server storage is full
 * **Returns**: 
 ```js
 {
@@ -115,5 +118,5 @@ Deletes a note with the id noteId
 * **Route**: /notes/{noteId}
 * **Parameters**: none
 * **Return codes**:
- * **HTTP 404**: If the note does not exist
+  * **HTTP 404**: If the note does not exist
 * **Returns**: nothing
