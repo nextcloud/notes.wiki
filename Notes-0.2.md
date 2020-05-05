@@ -1,3 +1,5 @@
+This API is deprecated. Please check the new [REST API documentation](https://github.com/nextcloud/notes/blob/master/docs/api/README.md).
+
 ## Get all notes
 
 * **Status**: Implemented
