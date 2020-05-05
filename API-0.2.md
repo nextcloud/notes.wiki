@@ -1,4 +1,4 @@
-The **Notes app 0.2** offers a RESTful API
+The **Notes app 0.2** offers a RESTful API. This API is deprecated. Please refer to the new [REST API documentation](https://github.com/nextcloud/notes/blob/master/docs/api/README.md).
 
 ## Authentication & Basics
 Because REST is stateless you have to send user and password each time you access the API. Therefore running Nextcloud **with SSL is highly recommended** otherwise **everyone in your network can log your credentials**.
