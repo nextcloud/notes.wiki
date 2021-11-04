@@ -2,7 +2,7 @@
   - [Known apps which use the Notes API](#known-apps-which-use-the-notes-api)
   - [Known apps which integrate with the Notes app without using the Notes API](#known-apps-which-integrate-with-the-notes-app-without-using-the-notes-api)
   - [Others](#others)
-- [3rd-party developer documentation](3rd-party-developer-documentation)
+- [3rd-party developer documentation](#3rd-party-developer-documentation)
 
 # 3rd-party clients
 
