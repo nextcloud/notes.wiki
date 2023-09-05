@@ -22,6 +22,10 @@ The Notes API provides a interface that focuses on the contents of the Notes app
 - [CloudNotes](https://github.com/owncloud/notes-iOS-App)
   - [iTunes](https://itunes.apple.com/us/app/cloudnotes-owncloud-notes/id813973264?ls=1&mt=8)
 
+### Linux desktop and mobile
+
+- [Iotas](https://gitlab.gnome.org/World/iotas)
+  - [Flathub](https://flathub.org/apps/org.gnome.gitlab.cheywood.Iotas)
 
 ### OS X
 
@@ -51,11 +55,6 @@ The Notes API provides a interface that focuses on the contents of the Notes app
 
 - [QOwnNotes](https://www.qownnotes.org/)
   - [Installation manual](https://www.qownnotes.org/installation/)
-
-### Linux desktop and mobile
-
-- [Iotas](https://gitlab.gnome.org/World/iotas)
-  - [Flathub](https://flathub.org/apps/org.gnome.gitlab.cheywood.Iotas)
 
 ## Others
 
