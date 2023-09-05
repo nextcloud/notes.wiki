@@ -52,6 +52,11 @@ The Notes API provides a interface that focuses on the contents of the Notes app
 - [QOwnNotes](https://www.qownnotes.org/)
   - [Installation manual](https://www.qownnotes.org/installation/)
 
+### Linux desktop and mobile
+
+- [Iotas](https://gitlab.gnome.org/World/iotas)
+  - [Flathub](https://flathub.org/apps/org.gnome.gitlab.cheywood.Iotas)
+
 ## Others
 
 ### Google Keep export
