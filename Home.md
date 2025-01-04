@@ -39,9 +39,12 @@ The Notes API provides a interface that focuses on the contents of the Notes app
 - [Nextcloud notes client](https://github.com/scharel/harbour-nextcloudnotes)
   - [OpenRepos](https://openrepos.net/content/scharel/nextcloud-notes)
 
-## Alexa skill
+### Alexa skill
 
 - [Nextcloud Notes Alexa Skill](https://github.com/mathiasconradt/nextcloud-notes-alexa-skill) (currently not maintained)
+
+### Others
+- [NextCloud Notes Command Line Interface](https://git.danielmoch.com/nncli/about) (currently not maintained)
 
 ## Known apps which integrate with the Notes app without using the Notes API
 
