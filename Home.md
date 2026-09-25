@@ -16,6 +16,9 @@ The Notes API provides an interface that focuses on the contents of the Notes ap
 - [Nextcloud Notes](https://github.com/nextcloud/notes-android)
   - [Google Play](https://play.google.com/store/apps/details?id=it.niedermann.owncloud.notes)
   - [F-Droid](https://f-droid.org/packages/it.niedermann.owncloud.notes/)
+- [Quillpad](https://github.com/quillpad/quillpad) (Nextcloud sync is experimental)
+  - [Google Play](https://play.google.com/store/apps/details?id=io.github.quillpad)
+  - [F-Droid](https://f-droid.org/packages/io.github.quillpad/)
 
 ### iOS
 
@@ -25,7 +28,7 @@ The Notes API provides an interface that focuses on the contents of the Notes ap
 ### Linux desktop and mobile
 
 - [Iotas](https://gitlab.gnome.org/World/iotas)
-  - [Flathub](https://flathub.org/apps/org.gnome.gitlab.cheywood.Iotas)
+  - [Flathub](https://flathub.org/apps/org.gnome.World.Iotas)
 
 ### OS X
 
@@ -36,6 +39,10 @@ The Notes API provides an interface that focuses on the contents of the Notes ap
 
 - [Nextcloud notes client](https://github.com/scharel/harbour-nextcloudnotes) (no updates since 2023)
   - [OpenRepos](https://openrepos.net/content/scharel/nextcloud-notes)
+
+### AI assistants
+
+- [Nextcloud MCP Server](https://github.com/cbcoutinho/nextcloud-mcp-server): MCP server that gives AI assistants access to Nextcloud, including notes
 
 ## Known apps which integrate with the Notes app without using the Notes API
 
