@@ -19,6 +19,7 @@ The Notes API provides an interface that focuses on the contents of the Notes ap
 - [Quillpad](https://github.com/quillpad/quillpad) (Nextcloud sync is experimental)
   - [Google Play](https://play.google.com/store/apps/details?id=io.github.quillpad)
   - [F-Droid](https://f-droid.org/packages/io.github.quillpad/)
+- [QOwnNotes Android](https://github.com/qownnotes/qownnotes-android)
 
 ### iOS
 
